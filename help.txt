@@ -1,0 +1,95 @@
+VbMD - Markdown Viewer & Split Editor
+======================================
+
+VbMD (vbmd.exe) is a fast, standalone Windows viewer and live split-editor for
+local .md / .markdown files and online Markdown URLs.
+
+
+1. INSTALLATION
+---------------
+Extract vbmd.exe, vbmd.exe.manifest, and help.txt together into a permanent,
+user-writable folder (for example, C:\Tools\VbMD\) BEFORE associating .md
+files. Keeping vbmd.exe in a permanent writable folder ensures:
+- Your .md file association continues to point to the right location.
+- Custom themes can be saved to the Themes\ subfolder next to vbmd.exe.
+
+Note: Keep vbmd.exe.manifest in the same folder as vbmd.exe so dialogs and
+controls use modern Windows visual styles. Because vbmd.exe is unsigned,
+Windows SmartScreen may show a "More info -> Run anyway" prompt on first run.
+
+
+2. ASSOCIATING VbMD WITH .md FILES (IMPORTANT)
+----------------------------------------------
+To open .md and .markdown files directly from Windows Explorer by double-clicking:
+
+  1) Open View -> Options... (or Tools -> Associate .md Files).
+  2) Click "Associate .md Files".
+  3) On Windows 10 / 11, if another program (such as a web browser or text
+     editor) is already set as your default for .md files, Windows protects
+     that choice. When VbMD prompts you, click Yes to open Windows Default
+     Apps and select VbMD for .md / .markdown.
+     Alternatively, right-click any .md file in Explorer -> Open with ->
+     Choose another app -> VbMD -> Always.
+
+You can remove the association anytime from View -> Options... -> "Remove
+Association" (or Tools -> Remove .md Association).
+
+Command-line flags are also supported:
+  vbmd.exe /register     Register .md / .markdown association and exit
+  vbmd.exe /unregister   Remove VbMD .md / .markdown association and exit
+
+
+3. OPENING LOCAL FILES & ONLINE URLs
+------------------------------------
+- File -> Open / URL... (Ctrl+O):
+  * Enter or browse for a local .md / .markdown file, or pick from recent paths.
+  * Paste an http:// or https:// URL to download and view online Markdown.
+  * Standard GitHub (/blob/), GitLab (/-/blob/), and GitHub Gist URLs are
+    automatically converted to raw Markdown URLs.
+- Drag & Drop: Drop one or more .md files onto the VbMD window to open them.
+- In-Document Links:
+  * #heading links scroll to the matching heading.
+  * Relative or remote .md links open inside VbMD in a new tab.
+  * Other external URLs open in your default web browser.
+
+
+4. TABS & VIEW MODES
+--------------------
+- Single Instance: When enabled (default in Options), double-clicking more .md
+  files in Explorer opens them as new tabs in the running VbMD window instead
+  of launching extra windows.
+- Tab Controls:
+  * Click the X button on a tab, middle-click a tab, or press Ctrl+W to close.
+  * Double-click a tab to quickly toggle Split Edit + Preview mode.
+- View Modes (View menu):
+  * Preview Only         - Table of Contents + Rendered HTML
+  * Split Edit + Preview - Live side-by-side Markdown editor and HTML preview
+  * Editor Only          - Full-window Markdown editor
+- View -> Table of Contents toggles the left heading outline pane.
+
+
+5. THEMES, AUTO-RELOAD & OPTIONS
+--------------------------------
+Open View -> Options... to configure:
+- Dark Theme, Auto-Reload (watches open local files on disk and refreshes when
+  modified), Single Instance mode, Default View Mode, Default TOC visibility,
+  Editor Font Family & Size, and Recent Files history.
+- Theme Editor... (also under View -> Theme Editor...):
+  * Includes built-in presets: Dark, Light, Midnight Blue, and Sepia Paper.
+  * Create new themes, customize 15 color roles, fonts, font size, max width,
+    and optional custom CSS with live preview.
+  * Saved themes are stored as .ini files in the Themes\ folder next to vbmd.exe
+    (or %AppData%\VbMD\Themes\ if the app folder is read-only).
+
+
+6. KEYBOARD SHORTCUTS
+---------------------
+  Ctrl+N   New Markdown document (Split Edit mode)
+  Ctrl+O   Open local file or URL
+  Ctrl+W   Close active tab
+  Ctrl+S   Save active document (UTF-8)
+  Ctrl+E   Export rendered document to standalone HTML
+  Ctrl+P   Print
+  Ctrl+F   Find text in document
+  F3       Find next match (in Editor)
+  F5       Reload active local file or re-download URL
