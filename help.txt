@@ -91,5 +91,7 @@ Open View -> Options... to configure:
   Ctrl+E   Export rendered document to standalone HTML
   Ctrl+P   Print
   Ctrl+F   Find text in document
+  Ctrl+H   Find and replace (in Editor)
   F3       Find next match (in Editor)
+  Shift+F3 Find previous match (in Editor)
   F5       Reload active local file or re-download URL

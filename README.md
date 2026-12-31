@@ -37,14 +37,14 @@ Get the latest portable release (`VbMD.zip`):
 
 See [help.txt](help.txt) for full usage instructions and keyboard shortcuts.
 
-## Checksums (v1.0.2)
+## Checksums (v1.0.3)
 
 Verify downloads with PowerShell (`Get-FileHash <file> -Algorithm SHA256`):
 
 | File | SHA-256 |
 | --- | --- |
-| `VbMD.zip` | `3A7FE85CE1ED99F01BF5F78272B83E7BEFDECAAD374783C174FFAB0BB6491C76` |
-| `vbmd.exe` | `86D655638DAACB7DF934F300AF37A0F93626C2011E1F2F4D8C4E7AEAC16FFCBF` |
+| `VbMD.zip` | `5C3CA55978C423670F8709AAE3C273547AE7FE7E2F12B295EC173AC8DFD6A617` |
+| `vbmd.exe` | `A409FA8E876A5F2707E6A152F1D1689584828F2E5064E735FDFDB6C0887630C8` |
 
 ## Support & License
 
